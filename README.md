@@ -375,10 +375,10 @@ contain no patient data; the clinical recordings are not distributed.
 
 If you use this code or the released weights, please cite the paper:
 
-> F. Wu et al., *Sixteen electrodes approximate full-vest electrocardiographic imaging in real-world
-> clinical recordings*, 2026 (submitted). Code and weights: https://github.com/FupingWu90/posq-mae-ecgi
-> (archived on Zenodo, all versions: https://doi.org/10.5281/zenodo.23573242).
-
+> Fuping Wu, Hong Shen Wong, Keenan Saleh, Akriti Naraen, Jack Samways, Nadine Ali, Ji-Jian Chow, Johanna Tonko, Rahul Ghelani, Xiahai Zhuang, Choon Hwai Yap, Prapa Kanagaratnam, Matthew Shun-Shin, Zachary Whinnett, Ahran Arnold, *Sixteen electrodes approximate full-vest electrocardiographic imaging in real-world clinical recordings*, 2026, arXiv preprint arXiv:2612.25537.
+>
+> 
+> Code and weights: https://github.com/FupingWu90/posq-mae-ecgi (archived on Zenodo, all versions: https://doi.org/10.5281/zenodo.23573242).
 [![DOI](https://zenodo.org/badge/1358517805.svg)](https://doi.org/10.5281/zenodo.23573242)
 
 ## License
